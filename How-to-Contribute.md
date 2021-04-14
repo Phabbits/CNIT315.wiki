@@ -4,6 +4,7 @@ __[New to Github](#new-to-github)__
 __[Coding Standards](#coding-standards)__
 - [Variable Naming](#variable-naming)
 - [Function Declaration](#function-declaration)
+- [Printing Output](#printing-output)
 
 __[Style Guide](#style-guide)__
 - [Indentation](#indentation)
@@ -72,6 +73,11 @@ Any variable that is a pointer to another variable should have `Ptr` tagged onto
 
 ### Function Declaration
 All functions will be declared after main, with a function prototype copied to a designated `// Function prototypes` section before main. See [Function Prototypes](#function-prototypes) on how to style the prototype statement.
+
+### Printing Output
+The defacto standard console width is 80 characters, so no single line output should be more than this.
+
+Newline characters `\n` should be implemented at the end of a print statement because of line-buffering which may cause a line to not appear until a newline character. [Source](https://softwareengineering.stackexchange.com/questions/381711/why-use-trailing-newlines-instead-of-leading-with-printf)
 
 ## Style Guide
 The style guide is standard and following it will make your code easier to read, especially for reviewers. The guide may seem nitpicky but getting into the habit of good coding will make things easier for you and others.
