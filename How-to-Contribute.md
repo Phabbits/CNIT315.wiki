@@ -3,7 +3,7 @@ __[New to Github](#new-to-github)__
 
 __[Coding Standards](#coding-standards)__
 - [Variable Naming](#variable-naming)
-
+- [Function Declaration](#function-declaration)
 
 __[Style Guide](#style-guide)__
 - [Indentation](#indentation)
@@ -13,6 +13,7 @@ __[Style Guide](#style-guide)__
 - [Parentheses](#parentheses)
 - [Logical Operators](#logical-operators)
 - [Pointers](#pointers)
+- [Function Prototypes](#function-prototypes)
 - [Commenting](#commenting)
 
 __[Issues](#issues)__
@@ -68,6 +69,9 @@ for (i=0; i<10; i+=1){
 
 #### Pointer Variables
 Any variable that is a pointer to another variable should have `Ptr` tagged onto the end of the variable name. For example `int *playerLivesPtr = &playerLives`.
+
+### Function Declaration
+All functions will be declared after main, with a function prototype copied to a designated `// Function prototypes` section before main. See [Function Prototypes](#function-prototypes) on how to style the prototype statement.
 
 ## Style Guide
 The style guide is standard and following it will make your code easier to read, especially for reviewers. The guide may seem nitpicky but getting into the habit of good coding will make things easier for you and others.
@@ -188,20 +192,29 @@ Pointer declarations will have the indirection operator attached to the variable
 
 Per the naming conventions all pointers must end with `Ptr`.
 
+### Function prototypes
+Function prototypes will be declared before main and will include the parameter names from the function. This will allow for a simple copy and paste of the function declaration statement to the top when it is done.
+
+```
+// Function prototypes
+void displayResults(struct Player *playerPtr);
+```
+
 ### Commenting
 Comments are critical for code that will be reviewed, shared, and edited. As is our quest in coding, knowing when and how much to comment will improve readability and manageability. There are a few different types of comments.
 
 #### Function Documentation
-These comments take place at the beginning of a function. The Documentation should include the function's purpose, parameters, and what it returns. For documentation the `///` is used. A scripts documentation of Docstring might look like this:
+These comments take place at the beginning of a function. The Documentation should include the function's purpose, parameters, and what it returns. For documentation a multiline comment is used with the beginning and ending line taking up all 80 characters of a standard console display.
 ```
-/// @function  convert_string_to_decimal(str_num)
-/// @description  Convert a string to a decimal
-/// @param str_num | A string containing a decimal number
-//  Returns a decimal number
-
-// Actual Code
+/******************************************************************************
+* Function:    displayResults
+* Description: Print list of results
+* Parameters:  playerPtr, Player *, pointer to the player
+* Return:      void
+******************************************************************************/
+void displayResults(struct Player *playerPtr){
+  // Actual Code
 ```
-The `@function`, `@description`, and `@param` are special documentation keywords that allow the user see information about the function while coding. For example, the `@function` keyword will autocomplete the function and show the parameter `(str_num)` when someone tries to use it. The `@param` line is set up as follows `/// @param ARGUMENT_NAME | ARGUMENT_DESCRIPTION; ARGUMENT_RANGE(if applicable)`. 2 spaces should be used after these keywords for better readability.
 
 #### In-line comments
 
