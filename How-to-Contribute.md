@@ -144,7 +144,7 @@ Space can convey meaning and make what is happening in the code much clearer if 
 | Parameter Assignment | No | `function(param=1)` |
 | After keyword<sup>1</sup> | Yes | `while (x > 2 && y < 3)`{ |
 | `for` loop assignments | No | `for i=10` etc. |
-| `for` loop sections | Yes | `for (i=10; i>0; i += 1)` (After semicolons) |
+| `for` loop sections | Yes | `for (i=10; i>0; i++)` (After semicolons) |
 | After commas | Yes | `fuction(param1, param2, param3)` |
 | Around parentheses | No | `grid = (room_height / 64) * 5` |
 | After statements, before braces | No | `if x == true{` |
