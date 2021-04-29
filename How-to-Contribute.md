@@ -142,7 +142,7 @@ Space can convey meaning and make what is happening in the code much clearer if 
 | Variable Assignment | Yes | `speed = 5` |
 | Operators | Yes | `speed += 5` `height * room_height` `speed < 5`|
 | Parameter Assignment | No | `function(param=1)` |
-| After keyword<sup>1</sup> | Yes | `while (x > 2 && y < 3)`{ |
+| After keyword<sup>1</sup> | Yes | `while (x > 2 && y < 3){` |
 | `for` loop assignments | No | `for i=10` etc. |
 | `for` loop sections | Yes | `for (i=10; i>0; i++)` (After semicolons) |
 | After commas | Yes | `fuction(param1, param2, param3)` |
